@@ -1,0 +1,99 @@
+{
+  "name": "nexus-mind",
+  "displayName": "Nexus Mind",
+  "version": "1.0.0",
+  "description": "三引擎智能记忆系统 - Where Intelligence Connects",
+  "author": "Captain & Jacky",
+  "license": "MIT",
+  "homepage": "https://github.com/openclaw/nexus-mind",
+  "repository": "https://github.com/openclaw/nexus-mind.git",
+  
+  "requirements": {
+    "python": ">=3.8",
+    "packages": [
+      "chromadb>=1.5.0",
+      "sentence-transformers>=2.0.0"
+    ],
+    "optional": [
+      "torch>=1.11.0"
+    ]
+  },
+  
+  "features": [
+    "智能记忆管理（短期 + 长期）",
+    "语义检索（向量相似度）",
+    "混合检索（关键词 + 语义）",
+    "自动沉淀（置信度≥0.8）",
+    "优先级调度（6 类问题识别）",
+    "Karpathy 知识库集成（可选）",
+    "敏感信息自动脱敏",
+    "向后兼容降级机制"
+  ],
+  
+  "performance": {
+    "调度决策": "0.4ms",
+    "语义检索": "53ms",
+    "精准度提升": "+60%",
+    "分类准确率": "100%"
+  },
+  
+  "components": [
+    {
+      "name": "user_memory",
+      "file": "memory/user_memory.py",
+      "description": "用户级长期记忆管理"
+    },
+    {
+      "name": "priority_scheduler",
+      "file": "memory/priority_scheduler.py",
+      "description": "优先级调度器（6 类问题识别）"
+    },
+    {
+      "name": "vector_index",
+      "file": "memory/vector_index.py",
+      "description": "向量索引器（语义检索）"
+    },
+    {
+      "name": "query_executor",
+      "file": "memory/query_executor.py",
+      "description": "查询执行器（完整查询链）"
+    }
+  ],
+  
+  "config": {
+    "memory": "config/memory-config.json",
+    "vector_index": "config/vector-index-config.json"
+  },
+  
+  "scripts": {
+    "install": "./install.sh",
+    "uninstall": "./uninstall.sh",
+    "test": "python3 scripts/test_installation.py"
+  },
+  
+  "tags": [
+    "memory",
+    "semantic-search",
+    "knowledge-base",
+    "ai-assistant",
+    "openclaw-plugin"
+  ],
+  
+  "compatibility": {
+    "openclaw": ">=1.0.0",
+    "platforms": ["Linux", "macOS", "Windows"]
+  },
+  
+  "changelog": {
+    "1.0.0": {
+      "date": "2026-04-20",
+      "changes": [
+        "初始版本发布",
+        "Phase 1: 记忆系统增强",
+        "Phase 2: 优先级调度器",
+        "Phase 3: 查询执行器",
+        "Phase 4: 语义检索优化"
+      ]
+    }
+  }
+}

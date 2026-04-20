@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "memory": {
+    "db_path": "~/.openclaw/workspace/memory/user_memory.db",
+    "enable_classification": true,
+    "auto_deposit": true,
+    "deposit_threshold": 0.8,
+    "sanitize_enabled": true,
+    "max_memories_per_query": 20,
+    "default_hours": 48
+  },
+  "vector_index": {
+    "enabled": true,
+    "model_name": "paraphrase-multilingual-MiniLM-L12-v2",
+    "collection_name": "memory_index",
+    "persist_directory": "~/.openclaw/workspace/memory/vector_index",
+    "cache_enabled": true,
+    "search_limit_multiplier": 2
+  },
+  "scheduler": {
+    "enabled": true,
+    "confidence_threshold": 0.6,
+    "enable_classification": true,
+    "enable_routing": true,
+    "log_decisions": true
+  },
+  "karpathy_integration": {
+    "enabled": true,
+    "base_path": "~/.openclaw/workspace/karpathy-knowledge-base",
+    "auto_deposit": true,
+    "deposit_threshold": 0.8,
+    "hybrid_mode": true
+  },
+  "performance": {
+    "timeout_karpathy": 5,
+    "timeout_generation": 30,
+    "enable_caching": true,
+    "batch_vectorization": true
+  }
+}

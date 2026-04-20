@@ -1,0 +1,36 @@
+<svg width="400" height="120" viewBox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- 横向版本 (用于文档页眉) -->
+  <defs>
+    <linearGradient id="brainGradientHorizontal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0066FF"/>
+      <stop offset="100%" style="stop-color:#7B68EE"/>
+    </linearGradient>
+    <radialGradient id="nodeGradientHorizontal">
+      <stop offset="0%" style="stop-color:#00FF88"/>
+      <stop offset="100%" style="stop-color:#0066FF"/>
+    </radialGradient>
+  </defs>
+  
+  <!-- Logo 图标 (左侧) -->
+  <circle cx="60" cy="60" r="25" fill="url(#brainGradientHorizontal)"/>
+  <circle cx="60" cy="20" r="8" fill="url(#nodeGradientHorizontal)"/>
+  <circle cx="25" cy="85" r="8" fill="url(#nodeGradientHorizontal)"/>
+  <circle cx="95" cy="85" r="8" fill="url(#nodeGradientHorizontal)"/>
+  <line x1="60" y1="35" x2="60" y2="23" stroke="#7B68EE" stroke-width="2" opacity="0.6"/>
+  <line x1="45" y1="70" x2="32" y2="80" stroke="#7B68EE" stroke-width="2" opacity="0.6"/>
+  <line x1="75" y1="70" x2="88" y2="80" stroke="#7B68EE" stroke-width="2" opacity="0.6"/>
+  
+  <!-- 文字 (右侧) -->
+  <text x="110" y="65" 
+        font-family="Arial, sans-serif" 
+        font-size="36" 
+        font-weight="bold" 
+        fill="url(#brainGradientHorizontal)">NEXUS MIND</text>
+  
+  <!-- 口号 -->
+  <text x="110" y="90" 
+        font-family="Arial, sans-serif" 
+        font-size="14" 
+        font-style="italic"
+        fill="#7B68EE">Where Intelligence Connects</text>
+</svg>
