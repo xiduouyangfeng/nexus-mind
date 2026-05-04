@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite3
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.env/
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data directories (runtime)
+data/memories/
+data/vector_index/
+data/sessions/
+data/daily-brief/
+data/long_term/
+data/profile/
+
+# Logs
+*.log
+cron.log
+
+# Generated
+*.bak
+*.tmp

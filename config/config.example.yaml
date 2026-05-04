@@ -1,0 +1,30 @@
+# Nexus Mind Memory System Configuration
+workspace: "${OPENCLAW_WORKSPACE}"
+
+memory:
+  db_path: "${workspace}/data/memories/user_memory.db"
+  sanitize_enabled: true
+  auto_deposit: true
+  deposit_threshold: 0.45
+  max_memories_per_query: 20
+  default_hours: 48
+
+vector_index:
+  enabled: true
+  model_name: "paraphrase-multilingual-MiniLM-L12-v2"
+  collection_name: "memory_index"
+  persist_directory: "${workspace}/data/vector_index"
+  cache_enabled: true
+  search_limit_multiplier: 2
+
+scheduler:
+  enabled: true
+  confidence_threshold: 0.6
+  enable_classification: true
+  enable_routing: true
+  log_decisions: true
+
+performance:
+  timeout_seconds: 30
+  enable_caching: true
+  batch_vectorization: true
